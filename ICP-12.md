@@ -1,4 +1,4 @@
-In Class Programming on image classification with CNN
+In Class Programming on Text Prediction using saved models.
 
 Marcus Wong Ken Ji
 
