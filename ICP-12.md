@@ -2,7 +2,7 @@ In Class Programming on Text Prediction using saved models.
 
 Marcus Wong Ken Ji
 
-4/24/2021
+4/23/2021
 
 Description of ICP: Learning how to save and utilize saved model to predict new text data, apply GridSearchCV on source codes, and applying code on spam dataset to observe accuracies.
 
